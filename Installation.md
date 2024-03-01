@@ -7,17 +7,17 @@
 - add more if I missed any
 
 ## Steps
-# To Boot the Frontend
+### To Boot the Frontend
 1. In Fretty/frontend/:
 ``` bash
 npm install
 npm start
 ```
 
-# To Boot the Backend
+### To Boot the Backend
 2. build Fretty.http in Rider or other application. (elaborate later)
 
-# Setting up through Docker
+## Setting up through Docker
 
 1. Ensure Docker Desktop is open and ready
 2. In Fretty/frontend:
